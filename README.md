@@ -1,4 +1,4 @@
-## Hi, I'm Ankit Kumar! 👋
+## Hi, I'm Ankit Jha! 👋
 Passionate early-career developer building intelligent and impactful applications.
 
 ### About Me
